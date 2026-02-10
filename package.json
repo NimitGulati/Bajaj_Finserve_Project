@@ -1,0 +1,25 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "REST API for Chitkara University Qualifier Assessment",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["rest-api", "express", "bfhl"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "express-rate-limit": "^7.1.5",
+    "@google/generative-ai": "^0.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
